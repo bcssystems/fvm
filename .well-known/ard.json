@@ -1,0 +1,11 @@
+{
+  "name": "Fundación Veamos México",
+  "description": "Recursos públicos del sitio web de Fundación Veamos México.",
+  "resources": [
+    {
+      "name": "Sitio web",
+      "url": "https://fvm.smarttech.icu/",
+      "type": "website"
+    }
+  ]
+}

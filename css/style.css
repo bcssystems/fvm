@@ -2242,7 +2242,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  height: min(70vh, 620px);
+  height: min(75vh, 680px);
   padding: 2rem clamp(2rem, 6vw, 6rem);
   overflow: hidden;
 }
@@ -2253,6 +2253,58 @@ body {
   height: 100%;
   object-fit: contain;
   object-position: center;
+}
+
+/* Interacciones visuales para dispositivos con mouse */
+@media (hover: hover) and (pointer: fine) {
+  .about-preview__image,
+  .about-story__image,
+  .purpose-row__image,
+  .community__image,
+  .territory-preview__image,
+  .territorial__image,
+  .service-image,
+  .pillar-card__image,
+  .solidarity-card__image,
+  .impact-figure__image,
+  .mobile-units__image,
+  .social-preview__image,
+  .alliances__image {
+    overflow: hidden;
+  }
+
+  .about-story__image img,
+  .about-preview__image img,
+  .purpose-row__image img,
+  .community__image img,
+  .territory-preview__image img,
+  .territorial__image img,
+  .service-image img,
+  .pillar-card__image img,
+  .solidarity-card__image img,
+  .impact-figure__image img,
+  .mobile-units__image img,
+  .social-preview__image img,
+  .alliances__image img {
+    transition: transform 450ms ease, filter 450ms ease;
+  }
+
+  .about-story__image:hover img,
+  .about-preview__image:hover img,
+  .purpose-row__image:hover img,
+  .community__image:hover img,
+  .territory-preview__image:hover img,
+  .territorial__image:hover img,
+  .service-image:hover img,
+  .pillar-card__image:hover img,
+  .solidarity-card__image:hover img,
+  .impact-figure__image:hover img,
+  .mobile-units__image:hover img,
+  .social-preview__image:hover img,
+  .alliances__image:hover img {
+    filter: brightness(1.04);
+    transform: scale(1.045);
+  }
 }
 
 .partners {
@@ -2372,7 +2424,7 @@ body {
 
 .site-footer__logo {
   display: block;
-  width: 150px;
+  width: 205px;
   margin-bottom: 1.5rem;
 }
 
@@ -3154,6 +3206,7 @@ body {
   }
 
   .site-footer__logo {
+    width: 175px;
     margin-bottom: 1rem;
   }
 }
@@ -3224,8 +3277,12 @@ body {
   .intro p {
     font-size: 0.94rem;
     line-height: 1.55;
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
   }
 
+  .hero,
   .hero,
   .commitment-hero,
   .about-hero,
@@ -3463,5 +3520,152 @@ body {
 
   .locations__heading h2 {
     font-size: 1.25rem;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .topbar__inner {
+    position: relative;
+  }
+
+  .navbar-collapse {
+    position: absolute;
+    z-index: 5;
+    top: 100%;
+    right: 0.75rem;
+    width: min(86vw, 320px);
+    margin: 0;
+    padding: 0.75rem 1rem 1rem;
+    border-radius: 0 0 0.75rem 0.75rem;
+    background: var(--fvm-teal);
+    box-shadow: 0 12px 24px rgba(18, 60, 68, 0.2);
+  }
+
+  .navbar-collapse .navbar-nav {
+    align-items: stretch !important;
+  }
+
+  .navbar-collapse .nav-link {
+    padding: 0.7rem 0.25rem !important;
+    text-align: right;
+  }
+
+  .commitment-hero,
+  .about-hero,
+  .impact-page-hero,
+  .contact-page-hero {
+    background-position: center center;
+    background-size: cover;
+  }
+
+  .territory-preview__image {
+    height: min(70vh, 560px);
+    padding: 1.25rem;
+  }
+}
+
+/* Espaciado vertical más compacto en escritorio */
+@media (min-width: 768px) {
+  .about-preview,
+  .vision-care,
+  .territory-preview,
+  .partners,
+  .commitment-care,
+  .services,
+  .pillars,
+  .about-story,
+  .purpose,
+  .values,
+  .community,
+  .solidarity,
+  .transforming,
+  .impact-figures,
+  .territorial,
+  .mobile-units,
+  .social-preview {
+    padding-top: 4.5rem;
+    padding-bottom: 5rem;
+  }
+
+  .locations {
+    margin-top: 4rem;
+    margin-bottom: 5rem;
+  }
+}
+
+/* Contraste WCAG AA para botones y textos teal */
+.about-preview__button,
+.impact__button,
+.vision-care__button,
+.territory-preview__button {
+  border-color: #0b7180;
+  background-color: #0b7180;
+}
+
+.vision-card__content h3 {
+  color: #0b7180;
+}
+
+.site-footer {
+  background-color: #0b7180;
+}
+
+@media (min-width: 768px) {
+  .about-preview,
+  .vision-care,
+  .territory-preview,
+  .partners,
+  .commitment-care,
+  .services,
+  .pillars,
+  .about-story,
+  .purpose,
+  .values,
+  .community,
+  .solidarity,
+  .transforming,
+  .impact-figures,
+  .territorial,
+  .mobile-units,
+  .social-preview {
+    padding-top: 1.75rem;
+    padding-bottom: 2rem;
+  }
+
+  .about-preview__line,
+  .territory-preview__line,
+  .vision-care__line,
+  .partners__line,
+  .commitment-care__line,
+  .services__line,
+  .pillars__line,
+  .about-story__line,
+  .purpose__line,
+  .values__line,
+  .community__line,
+  .solidarity__line,
+  .transforming__line,
+  .mobile-units__line,
+  .social-preview__line {
+    margin-bottom: 1.75rem;
+  }
+
+  .impact-figures__heading,
+  .territorial__heading {
+    margin-bottom: 2rem;
+  }
+
+  .locations {
+    margin-top: 3rem;
+    margin-bottom: 4rem;
+  }
+
+  .intro {
+    padding-top: 3.25rem;
+    padding-bottom: 2.5rem;
+  }
+
+  .intro p {
+    padding-top: 1.5rem;
   }
 }

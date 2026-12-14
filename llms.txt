@@ -1,0 +1,11 @@
+# Fundación Veamos México
+
+> Fundación Veamos México trabaja para acercar servicios oftalmológicos especializados y salud visual a comunidades que más lo necesitan.
+
+## Sitio web
+
+- [Inicio](https://fvm.smarttech.icu/): misión y resumen de la fundación.
+- [Sobre nosotros](https://fvm.smarttech.icu/nosotros.html): historia, propósito y valores.
+- [Nuestro impacto](https://fvm.smarttech.icu/impacto.html): resultados y presencia territorial.
+- [Nuestro compromiso](https://fvm.smarttech.icu/compromiso.html): servicios y pilares de atención.
+- [Contacto](https://fvm.smarttech.icu/contacto.html): clínicas, sucursales y medios de contacto.

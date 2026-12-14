@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contacta a Fundación Veamos México.">
+  <title>Contacto | Fundación Veamos México</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="inner-page">
+  <header class="inner-page__header">
+    <nav class="topbar navbar navbar-expand-lg" aria-label="Navegación principal">
+      <div class="container topbar__inner">
+        <a class="brand" href="index.html" aria-label="Fundación Veamos México, inicio">
+          <img src="assets/imgs/logos/fvm.webp" alt="Fundación Veamos México">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation"
+          aria-controls="mainNavigation" aria-expanded="false" aria-label="Abrir menú">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavigation">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-4">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="compromiso.html">Nuestro compromiso</a></li>
+            <li class="nav-item"><a class="nav-link" href="nosotros.html">Sobre nosotros</a></li>
+            <li class="nav-item"><a class="nav-link" href="impacto.html">Nuestro impacto</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section class="contact-page-hero" aria-label="Contacto">
+      <div class="contact-page-hero__overlay"></div>
+      <div class="contact-page-hero__content">
+        <h1>CONTACTO</h1>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="intro contact-intro" aria-label="Información de contacto">
+      <div class="container">
+        <p>
+          En Fundación Veamos México queremos estar cerca de ti. Comunícate con nosotros, conoce nuestras ubicaciones
+          y recibe orientación sobre nuestros servicios de salud visual.
+        </p>
+      </div>
+    </section>
+
+    <section class="locations" aria-labelledby="locations-title">
+      <div class="locations__watermark" aria-hidden="true"></div>
+      <div class="container locations__inner">
+        <div class="locations__heading">
+          <h2 id="locations-title"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Encuentra tu punto de atención</h2>
+          <p>Selecciona tu ciudad o municipio</p>
+        </div>
+
+        <div class="locations__select-wrap">
+          <label class="visually-hidden" for="locationSelect">Selecciona tu ciudad o municipio</label>
+          <select id="locationSelect" class="locations__select">
+            <option value="" selected>Selecciona una ciudad o municipio</option>
+            <option value="leon">León</option>
+            <option value="guanajuato">Guanajuato</option>
+            <option value="celaya">Celaya</option>
+            <option value="lagos">Lagos de Moreno</option>
+            <option value="san-felipe">San Felipe</option>
+            <option value="san-miguel">San Miguel de Allende</option>
+            <option value="la-piedad">La Piedad</option>
+            <option value="salamanca">Salamanca</option>
+            <option value="caritas">Cáritas</option>
+            <option value="saltillo">Saltillo</option>
+          </select>
+        </div>
+
+        <div class="locations__results" id="locationResults" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="alliances" aria-labelledby="alliances-title">
+      <div class="container">
+        <div class="alliances__heading">
+          <h2 id="alliances-title">ALIANZAS Y COLABORACIÓN</h2>
+          <div class="alliances__line" aria-hidden="true"></div>
+        </div>
+
+        <div class="alliances__layout">
+          <div class="alliances__image">
+            <img src="assets/imgs/pantalla5/alianzas.webp" alt="Alianzas y colaboración con Fundación Veamos México">
+          </div>
+
+          <div class="alliances__form-wrap">
+            <h3>Formulario de atención</h3>
+            <form class="alliances__form" action="#" method="post">
+              <div class="alliances__field">
+                <label for="fullName">Nombre completo</label>
+                <input type="text" id="fullName" name="fullName" autocomplete="name" required>
+              </div>
+
+              <div class="alliances__field">
+                <label for="contactPhone">Teléfono de contacto</label>
+                <input type="tel" id="contactPhone" name="contactPhone" autocomplete="tel" required>
+              </div>
+
+              <div class="alliances__field">
+                <label for="contactEmail">Correo</label>
+                <input type="email" id="contactEmail" name="contactEmail" autocomplete="email" required>
+              </div>
+
+              <div class="alliances__field">
+                <label for="collaborationProposal">Propuesta de colaboración</label>
+                <textarea id="collaborationProposal" name="collaborationProposal" rows="7" required></textarea>
+              </div>
+
+              <button class="alliances__submit" type="submit">Enviar</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="social-preview" aria-labelledby="social-preview-title">
+      <div class="container">
+        <div class="social-preview__heading">
+          <h2 id="social-preview-title">REDES SOCIALES</h2>
+          <div class="social-preview__line" aria-hidden="true"></div>
+        </div>
+
+        <div class="social-preview__layout">
+          <div class="social-preview__image">
+            <img src="assets/imgs/pantalla5/celularesredessociales.webp" alt="Redes sociales de Fundación Veamos México">
+          </div>
+
+          <div class="social-preview__content">
+            <p>
+              En Fundación Veamos México, cada historia merece ser compartida. Acompáñanos en nuestras redes sociales
+              y descubre las jornadas, iniciativas y momentos que nos inspiran a seguir transformando vidas y llevando
+              esperanza a más comunidades.
+            </p>
+            <div class="social-preview__links" aria-label="Redes sociales">
+              <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+              <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+              <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="site-footer__column site-footer__legal">
+          <a class="site-footer__logo" href="index.html" aria-label="Fundación Veamos México, inicio">
+            <img src="assets/imgs/logos/fvm.webp" alt="Fundación Veamos México">
+          </a>
+          <a href="aviso-privacidad.html">Aviso de Privacidad</a>
+          <a href="quejas-sugerencias.html">Quejas y sugerencias</a>
+        </div>
+
+        <div class="site-footer__column site-footer__social">
+          <h2>Síguenos</h2>
+          <div class="site-footer__heading-line" aria-hidden="true"></div>
+          <p>Mantente informado sobre nuestras actividades y proyectos para transformar México.</p>
+          <div class="site-footer__social-links" aria-label="Redes sociales">
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div class="site-footer__column site-footer__contact">
+          <h2>Contacto</h2>
+          <div class="site-footer__heading-line" aria-hidden="true"></div>
+          <p>Recepción: 477 330 7245</p>
+          <a href="mailto:info@fundacionveamosmexico.com.mx">info@fundacionveamosmexico.com.mx</a>
+          <p>Lunes a Viernes: 8 am - 8 pm</p>
+          <p>Sábado y Domingo: 9 am - 4 pm</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -3619,7 +3619,18 @@ body {
   }
 
   .topbar > .topbar__inner > .brand {
-    display: none;
+    display: block;
+    right: 4.25rem;
+    left: auto;
+    width: 112px;
+    transform: translateY(-50%);
+  }
+
+  .topbar > .topbar__inner > .brand.is-scrolled {
+    right: 4.25rem;
+    left: auto;
+    width: 98px;
+    transform: translateY(-50%);
   }
 
   .navbar-collapse .mobile-menu-brand {

@@ -1,6 +1,26 @@
 (function () {
   "use strict";
 
+  // Introducir aquí el número internacional, sin espacios ni signos, cuando esté definido.
+  const WHATSAPP_NUMBER = "528444922728";
+  const WHATSAPP_MESSAGE = "Hola, me gustaría obtener más información sobre Fundación Veamos México.";
+
+  const whatsappButton = document.querySelector(".whatsapp-float");
+  if (whatsappButton) {
+    const normalizedNumber = WHATSAPP_NUMBER.replace(/\D/g, "");
+
+    if (normalizedNumber) {
+      whatsappButton.href = "https://wa.me/" + normalizedNumber + "?text=" + encodeURIComponent(WHATSAPP_MESSAGE);
+      whatsappButton.target = "_blank";
+      whatsappButton.rel = "noopener noreferrer";
+    } else {
+      whatsappButton.setAttribute("aria-label", "WhatsApp: número pendiente de configuración");
+      whatsappButton.addEventListener("click", function (event) {
+        event.preventDefault();
+      });
+    }
+  }
+
   const topbar = document.querySelector(".topbar");
   const brand = document.querySelector(".brand");
   const scrollThreshold = 40;

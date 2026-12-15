@@ -11,8 +11,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
-  <link rel="stylesheet" href="assets/fontawesome/css/all.min.css">
+  <link rel="preload" href="assets/bootstrap/css/bootstrap.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="assets/fontawesome/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css"><link rel="stylesheet" href="assets/fontawesome/css/all.min.css"></noscript>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="inner-page">
@@ -29,6 +30,9 @@
         </button>
 
         <div class="collapse navbar-collapse" id="mainNavigation">
+          <a class="mobile-menu-brand" href="index.html" aria-label="Fundación Veamos México, inicio">
+            <img src="assets/imgs/logos/fvm.webp" alt="Fundación Veamos México" width="370" height="188" decoding="async">
+          </a>
           <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-4">
             <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
             <li class="nav-item"><a class="nav-link" href="nosotros.html">Sobre nosotros</a></li>
@@ -286,6 +290,11 @@
       </div>
     </div>
   </footer>
+
+  <a class="whatsapp-float" href="#" aria-label="Contactar por WhatsApp" title="Contactar por WhatsApp">
+    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+    <span class="whatsapp-float__label">WhatsApp</span>
+  </a>
 
   <script src="assets/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="js/main.js"></script>

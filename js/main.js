@@ -2,7 +2,7 @@
   "use strict";
 
   // Introducir aquí el número internacional, sin espacios ni signos, cuando esté definido.
-  const WHATSAPP_NUMBER = "528444922728";
+  const WHATSAPP_NUMBER = "524772843465";
   const WHATSAPP_MESSAGE = "Hola, me gustaría obtener más información sobre Fundación Veamos México.";
 
   const whatsappButton = document.querySelector(".whatsapp-float");
@@ -10,7 +10,7 @@
     const normalizedNumber = WHATSAPP_NUMBER.replace(/\D/g, "");
 
     if (normalizedNumber) {
-      whatsappButton.href = "https://wa.me/" + normalizedNumber + "?text=" + encodeURIComponent(WHATSAPP_MESSAGE);
+      whatsappButton.href = "https://api.whatsapp.com/send/?phone=" + normalizedNumber + "&text=" + encodeURIComponent(WHATSAPP_MESSAGE);
       whatsappButton.target = "_blank";
       whatsappButton.rel = "noopener noreferrer";
     } else {
@@ -117,39 +117,39 @@
 
   const clinicsByLocation = {
     leon: [
-      { name: "FVM Campestre", address: "Av. Paseo del Moral 819-Local C y G, Valle del Campestre, León, Gto.", phone: "477 330 7245", phoneLink: "4773307245", email: "clinicaleoncampestre@fundacionveamosmexico.com.mx" },
-      { name: "FVM Centro", address: "C. Pino Suárez 201, Centro, 37000 León de los Aldama, Gto.", phone: "477 715 9139", phoneLink: "4777159139", email: "clinicaleoncentro@fundacionveamosmexico.com.mx" },
-      { name: "FVM Delta", address: "Blvd. Delta 806, Valle Delta, León, Gto.", phone: "477 330 6363", phoneLink: "4773306363", email: "clinicaleondelta@fundacionveamosmexico.com.mx" },
-      { name: "FVM Cruz Roja", address: "C. Pino Suárez 201, Centro, 37000 León de los Aldama, Gto.", phone: "477 330 6576", phoneLink: "4773306576", email: "clinicaleoncruzroja@fundacionveamosmexico.com.mx" }
+      { name: "FVM Campestre", address: "Av. Paseo del Moral 819-Local C y G, Valle del Campestre, León, Gto.", phone: "477 284 3465", phoneLink: "4772843465", email: "clinicaleoncampestre@fundacionveamosmexico.com.mx" },
+      { name: "FVM Centro", address: "C. Pino Suárez 201, Centro, 37000 León de los Aldama, Gto.", phone: "477 284 3465", phoneLink: "4772843465", email: "clinicaleoncentro@fundacionveamosmexico.com.mx" },
+      { name: "FVM Delta", address: "Blvd. Delta 806, Valle Delta, León, Gto.", phone: "477 284 3465", phoneLink: "4772843465", email: "clinicaleondelta@fundacionveamosmexico.com.mx" },
+      { name: "FVM Cruz Roja", address: "C. Pino Suárez 201, Centro, 37000 León de los Aldama, Gto.", phone: "477 284 3465", phoneLink: "4772843465", email: "clinicaleoncruzroja@fundacionveamosmexico.com.mx" }
     ],
     guanajuato: [
-      { name: "FVM Guanajuato Capital", address: "Plaza El Cantador, segundo piso, Guanajuato Capital.", phone: "473 732 8592", phoneLink: "4737328592", email: "clinicaguanajuato@fundacionveamosmexico.com.mx" }
+      { name: "FVM Guanajuato Capital", address: "Plaza El Cantador, segundo piso, Guanajuato Capital.", phone: "477 284 3465", phoneLink: "4772843465", email: "clinicaguanajuato@fundacionveamosmexico.com.mx" }
     ],
     celaya: [
-      { name: "FVM Celaya", address: "Av. Ferrocarril Central 705, Col. Los Laureles, Torre MAC 2.0, 3er piso, consultorio 325, Celaya, Gto.", phone: "464 190 9488", phoneLink: "4641909488", email: "clinicacelaya@fundacionveamosmexico.com.mx" }
+      { name: "FVM Celaya", address: "Av. Ferrocarril Central 705, Col. Los Laureles, Torre MAC 2.0, 3er piso, consultorio 325, Celaya, Gto.", phone: "461 179 9920", phoneLink: "4611799920", email: "clinicacelaya@fundacionveamosmexico.com.mx" }
     ],
     lagos: [
-      { name: "FVM Lagos de Moreno", address: "Calle Benito Juárez #246, int. 4 y 6, zona centro, Lagos de Moreno, Jal.", phone: "474 287 4197", phoneLink: "4742874197", email: "clinicalagos@fundacionveamosmexico.com.mx" }
+      { name: "FVM Lagos de Moreno", address: "Calle Benito Juárez #246, int. 4 y 6, zona centro, Lagos de Moreno, Jal.", phone: "477 284 3465", phoneLink: "4772843465", email: "clinicalagos@fundacionveamosmexico.com.mx" }
     ],
     "san-felipe": [
-      { name: "FVM San Felipe", address: "Plaza Vianney, Álvaro Obregón 112, Col. Centro, San Felipe, Gto.", phone: "428 690 3313", phoneLink: "4286903313", email: "clinicasanfelipe@fundacionveamosmexico.com.mx" }
+      { name: "FVM San Felipe", address: "Plaza Vianney, Álvaro Obregón 112, Col. Centro, San Felipe, Gto.", phone: "477 284 3465", phoneLink: "4772843465", email: "clinicasanfelipe@fundacionveamosmexico.com.mx" }
     ],
     "san-miguel": [
-      { name: "FVM San Miguel de Allende", address: "Plaza Magnolias Local 10, Calle del Conde, esq. Camino Antiguo a Querétaro, San Miguel, Gto.", phone: "415 169 6802", phoneLink: "4151696802", email: "clinicasanmigueldeallende@fundacionveamosmexico.com.mx" }
+      { name: "FVM San Miguel de Allende", address: "Plaza Magnolias Local 10, Calle del Conde, esq. Camino Antiguo a Querétaro, San Miguel, Gto.", phone: "461 179 9920", phoneLink: "4611799920", email: "clinicasanmigueldeallende@fundacionveamosmexico.com.mx" }
     ],
     "la-piedad": [
-      { name: "FVM La Piedad", address: "Jerecuaro 610, Santa Ana Pacueco.", phone: "352 114 6820", phoneLink: "3521146820", email: "clinicalapiedad@fundacionveamosmexico.com.mx" }
+      { name: "FVM La Piedad", address: "Jerecuaro 610, Santa Ana Pacueco.", phone: "477 284 3465", phoneLink: "4772843465", email: "clinicalapiedad@fundacionveamosmexico.com.mx" }
     ],
     salamanca: [
-      { name: "FVM Salamanca", address: "Tampico 706 A1, Col. Bellavista, Salamanca, Gto.", phone: "464 190 9488", phoneLink: "4641909488", email: "clinicasalamanca@fundacionveamosmexico.com.mx" }
+      { name: "FVM Salamanca", address: "Tampico 706 A1, Col. Bellavista, Salamanca, Gto.", phone: "461 179 9920", phoneLink: "4611799920", email: "clinicasalamanca@fundacionveamosmexico.com.mx" }
     ],
     caritas: [
-      { name: "FVM Cáritas", address: "C. Pino Suárez 201, Centro, 37000 León de los Aldama, Gto.", phone: "477 330 7245", phoneLink: "4773307245", email: "clinicaleoncaritas@fundacionveamosmexico.com.mx" }
+      { name: "FVM Cáritas", address: "C. Pino Suárez 201, Centro, 37000 León de los Aldama, Gto.", phone: "477 284 3465", phoneLink: "4772843465", email: "clinicaleoncaritas@fundacionveamosmexico.com.mx" }
     ],
     saltillo: [
-      { name: "FVM Saltillo", address: "Blvd. José María Rodríguez 445, Fracc. Los Lagos Residencial, Saltillo, Coah.", phone: "844 688 24 83", phoneLink: "8446882483", email: "clinicasaltillo@fundacionveamosmexico.com.mx" },
-      { name: "FVM Ramos Arizpe", address: "Calle Blvd. Jaime Benavides Pompa, Plaza Ramos, Ramos Arizpe, Coah.", phone: "844 688 24 83", phoneLink: "8446882483", email: "clinicaramosarizpe@fundacionveamosmexico.com.mx" },
-      { name: "FVM Nogalera", address: "Perif. Luis Echeverría 1474-1, Plaza Nogalera, Saltillo, Coah.", phone: "844 688 24 83", phoneLink: "8446882483", email: "clinicanogalera@fundacionveamosmexico.com.mx" }
+      { name: "FVM Saltillo", address: "Blvd. José María Rodríguez #404, Col. Los Doctores, Saltillo, Coahuila.", phone: "844 492 2728", phoneLink: "8444922728", email: "clinicasaltillo@fundacionveamosmexico.com.mx" },
+      { name: "FVM Ramos Arizpe", address: "Calle Blvd. Jaime Benavides Pompa, Plaza Ramos, Ramos Arizpe, Coah.", phone: "844 492 2728", phoneLink: "8444922728", email: "clinicaramosarizpe@fundacionveamosmexico.com.mx" },
+      { name: "FVM Nogalera", address: "Perif. Luis Echeverría 1474-1, Plaza Nogalera, Saltillo, Coah.", phone: "844 492 2728", phoneLink: "8444922728", email: "clinicanogalera@fundacionveamosmexico.com.mx" }
     ]
   };
 
@@ -164,7 +164,7 @@
     const clinics = clinicsByLocation[location] || [];
     locationResults.innerHTML = clinics.map(function (clinic) {
       const mapUrl = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(clinic.name + ", " + clinic.address);
-      const whatsappUrl = "https://wa.me/52" + clinic.phoneLink + "?text=" + encodeURIComponent("Hola, me gustaría solicitar una cita en " + clinic.name + ".");
+      const whatsappUrl = "https://api.whatsapp.com/send/?phone=52" + clinic.phoneLink + "&text=" + encodeURIComponent("Hola, me gustaría solicitar una cita en " + clinic.name + ".");
 
       return `<article class="location-card">
         <h3 class="location-card__title"><i class="fa-solid fa-house-medical" aria-hidden="true"></i>${clinic.name}</h3>

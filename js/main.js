@@ -147,7 +147,7 @@
       { name: "FVM Cáritas", address: "C. Pino Suárez 201, Centro, 37000 León de los Aldama, Gto.", phone: "477 284 3465", phoneLink: "4772843465", email: "clinicaleoncaritas@fundacionveamosmexico.com.mx" }
     ],
     saltillo: [
-      { name: "FVM Saltillo", address: "Blvd. José María Rodríguez #404, Col. Los Doctores, Saltillo, Coahuila.", phone: "844 492 2728", phoneLink: "8444922728", email: "clinicasaltillo@fundacionveamosmexico.com.mx" },
+      { name: "FVM Saltillo", address: "Blvd Jose Maria Rodriguez 445 Fracc Los lagos residencial, 25250, Saltilo Coahuila.", phone: "844 492 2728", phoneLink: "8444922728", email: "clinicasaltillo@fundacionveamosmexico.com.mx" },
       { name: "FVM Ramos Arizpe", address: "Calle Blvd. Jaime Benavides Pompa, Plaza Ramos, Ramos Arizpe, Coah.", phone: "844 492 2728", phoneLink: "8444922728", email: "clinicaramosarizpe@fundacionveamosmexico.com.mx" },
       { name: "FVM Nogalera", address: "Perif. Luis Echeverría 1474-1, Plaza Nogalera, Saltillo, Coah.", phone: "844 492 2728", phoneLink: "8444922728", email: "clinicanogalera@fundacionveamosmexico.com.mx" }
     ]

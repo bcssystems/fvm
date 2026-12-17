@@ -21,6 +21,22 @@
     }
   }
 
+  document.querySelectorAll(".transforming__video[data-youtube-id]").forEach(function (videoButton) {
+    videoButton.addEventListener("click", function () {
+      const videoId = videoButton.dataset.youtubeId;
+      const iframe = document.createElement("iframe");
+
+      iframe.className = "transforming__video-frame";
+      iframe.src = "https://www.youtube-nocookie.com/embed/" + videoId + "?autoplay=1&rel=0";
+      iframe.title = "Transformando vidas | Fundación Veamos México";
+      iframe.loading = "lazy";
+      iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+      iframe.allowFullscreen = true;
+
+      videoButton.replaceWith(iframe);
+    }, { once: true });
+  });
+
   const topbar = document.querySelector(".topbar");
   const brand = document.querySelector(".brand");
   const scrollThreshold = 40;
